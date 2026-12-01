@@ -4,7 +4,7 @@
 
 - 最新版本：见 [Releases](https://github.com/jf7peng/WeixinFileManager-releases/releases)
 - 更新清单：`update_manifest.json`（客户端默认读取 raw 地址）
-- 客户端：归巢 v1.3.2 起内置本更新源；v1.3.3 起在「设置 → 关于软件」中手动检查更新。
+- 客户端：归巢 v1.3.2 起内置本更新源；v1.3.4 起在「设置 → 关于软件」中手动检查更新。
 - 文件校验：manifest 内含 SHA-256；客户端下载后校验，失败不会安装。
 
 ## 说明
