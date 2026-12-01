@@ -1,0 +1,10 @@
+{
+  "version": "1.3.2",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.3.2/GuiChao_v1.3.2.exe",
+  "sha256": "04edbe2a650faa6cb3661732d267f9fdec83eb7064bf853ff43fa198e48c1bfa",
+  "size": 34770114,
+  "notes": "归巢 v1.3.2\n\n- 内置公开更新源：默认只手动检查更新，开启“启动时自动检查”后每天最多检查一次。\n- 下载后校验 SHA-256；更新在退出后替换 exe 并重启，失败保留 .bak。\n- 本版本未做代码签名，Windows 可能提示“未知发布者”。\n\n附件：\n- GuiChao_v1.3.2.exe\n- GuiChao_v1.3.2_Green.zip\n",
+  "min_version": "",
+  "require_signature": false,
+  "published_at": "2026-12-01T07:30:14+00:00"
+}
