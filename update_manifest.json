@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.6.0/GuiChao_v1.6.0.exe",
-  "sha256": "e6295609470004384147bb63dd6e9cb296df9a7d5078da29e933f9a51f1b3978",
-  "size": 38323358,
-  "notes": "v1.6.0 更新（稳定版）\n\n新增：\n- 可选只读 MCP 服务，供任意 Agent 查询归巢数据：\n  - stdio：`python -m guichao.mcp_server --home <数据目录>`\n  - 本机 HTTP：设置 → 后台与启动 → Agent 接入（MCP），默认 `127.0.0.1:8765/mcp`\n  - 10 个只读工具：版本、统计、文件、文件详情、建议、操作、溯源、规则、文档全文、微信目录\n  - 不提供移动/删除/撤销；所有写操作必须由人在桌面端确认\n- 设置页可开启/关闭 MCP、修改端口、复制 Agent 配置\n- 同时包含 v1.5.0 的回执内嵌可点击链接（PDF/DOCX/PPTX/HTML/LNK）\n\n文档：\n- docs/功能清单.md\n- docs/MCP接入.md\n\n测试：150 项通过。\n\n注意：MCP 默认关闭；只监听 127.0.0.1；HTTP 默认无 token，本机进程可访问，可在 settings.json 设置 mcp.token。\n\n附件：\n- GuiChao_v1.6.0.exe\n- GuiChao_v1.6.0_Green.zip\n",
+  "version": "1.7.0",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.7.0/GuiChao_v1.7.0.exe",
+  "sha256": "73aeadd90a570658dd6068cd13de6ef3a71f9a1318e9b3e2356acdc60cadb6f9",
+  "size": 38334149,
+  "notes": "v1.7.0 更新（稳定版）\n\nMCP 写操作（全部需要人工确认）：\n- guichao_preview_action：预览影响，不执行\n- guichao_execute_recommendations：执行选中的整理建议\n- guichao_move_file：移动单文件到目标目录\n- guichao_delete_file：删除单文件；默认隔离区，permanent=true 永久删除\n- guichao_undo_batch：撤销操作批次\n\n安全机制：\n- 写工具只在归巢桌面端开启的 HTTP MCP 服务中注册，stdio 模式仍只有查询工具；\n- 每次写操作都会在归巢主窗口弹出确认框，列出文件/来源/目标/删除方式；\n- 用户取消、关闭弹窗或 300 秒未处理，操作取消；\n- 归巢正在扫描/分析时拒绝写操作；\n- 执行仍走现有执行器：留痕回执、隔离区、操作记录、撤销规则不变；\n- 查询工具仍为只读 SQLite；MCP 只监听 127.0.0.1。\n\n测试：157 项通过；新增 7 项写工具测试（人工取消、执行建议、移动、隔离删除、永久删除、撤销、预览只读）。\n\n文档：docs/功能清单.md、docs/MCP接入.md。\n\n附件：\n- GuiChao_v1.7.0.exe\n- GuiChao_v1.7.0_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T02:06:47+00:00"
+  "published_at": "2026-12-03T02:25:27+00:00"
 }
