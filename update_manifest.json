@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.7.0/GuiChao_v1.7.0.exe",
-  "sha256": "73aeadd90a570658dd6068cd13de6ef3a71f9a1318e9b3e2356acdc60cadb6f9",
-  "size": 38334149,
-  "notes": "v1.7.0 更新（稳定版）\n\nMCP 写操作（全部需要人工确认）：\n- guichao_preview_action：预览影响，不执行\n- guichao_execute_recommendations：执行选中的整理建议\n- guichao_move_file：移动单文件到目标目录\n- guichao_delete_file：删除单文件；默认隔离区，permanent=true 永久删除\n- guichao_undo_batch：撤销操作批次\n\n安全机制：\n- 写工具只在归巢桌面端开启的 HTTP MCP 服务中注册，stdio 模式仍只有查询工具；\n- 每次写操作都会在归巢主窗口弹出确认框，列出文件/来源/目标/删除方式；\n- 用户取消、关闭弹窗或 300 秒未处理，操作取消；\n- 归巢正在扫描/分析时拒绝写操作；\n- 执行仍走现有执行器：留痕回执、隔离区、操作记录、撤销规则不变；\n- 查询工具仍为只读 SQLite；MCP 只监听 127.0.0.1。\n\n测试：157 项通过；新增 7 项写工具测试（人工取消、执行建议、移动、隔离删除、永久删除、撤销、预览只读）。\n\n文档：docs/功能清单.md、docs/MCP接入.md。\n\n附件：\n- GuiChao_v1.7.0.exe\n- GuiChao_v1.7.0_Green.zip\n",
+  "version": "1.7.1",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.7.1/GuiChao_v1.7.1.exe",
+  "sha256": "1aa53d06ff18350561617a67e27aa79f84955ced7c51edd7a3e2a16e23b074a7",
+  "size": 38338370,
+  "notes": "v1.7.1 更新（MCP 连接修复）\n\n- 修复浏览器直接打开 `http://127.0.0.1:8765/mcp` 显示 405：现在返回可读说明页；\n- MCP HTTP 支持 Streamable HTTP：\n  - `Mcp-Session-Id` 会话头；\n  - POST 可用 `text/event-stream` 返回 SSE；\n  - GET 支持 SSE 保活，兼容 WorkBuddy 等客户端；\n  - 保留普通 JSON 响应。\n- 修复 WorkBuddy `spawn python ENOENT` 的配置引导：\n  - 设置页分开「复制 HTTP 配置」与「复制 stdio 配置」；\n  - WorkBuddy 推荐 HTTP 配置：`type: http` + `url: http://127.0.0.1:8765/mcp`；\n  - stdio 配置使用本机绝对 Python 路径；打包版无 Python 时会提示改用 HTTP。\n- 新增 `--mcp-stdio` 无界面入口（有 Python/控制台时可用）。\n- 全量 159 项测试通过；OCR 自检通过。\n\n注意：MCP 写操作仍需在归巢桌面端弹窗人工确认。\n\n附件：\n- GuiChao_v1.7.1.exe\n- GuiChao_v1.7.1_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T02:25:27+00:00"
+  "published_at": "2026-12-03T02:58:34+00:00"
 }
