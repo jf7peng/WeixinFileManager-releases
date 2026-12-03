@@ -1,10 +1,10 @@
 {
-  "version": "1.3.4",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.3.4/GuiChao_v1.3.4.exe",
-  "sha256": "ee63c11387fdbc65774a3b794afb977c4cd963c79fb95a11afd0449e668e5ba4",
-  "size": 34771108,
-  "notes": "归巢 v1.3.4\n\n- 设置页保持纵向线性滚动；顶部子导航点击后滚动到对应区块，不再切换整页。\n- “保存全部设置”移到顶部工具栏，滚动到任何位置都能直接保存。\n- 关于软件页仍只保留软件说明、当前版本和检查更新。\n- 托盘右键菜单保留“设置”“关于”。\n\n附件：\n- GuiChao_v1.3.4.exe\n- GuiChao_v1.3.4_Green.zip\n",
+  "version": "1.6.0",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.6.0/GuiChao_v1.6.0.exe",
+  "sha256": "e6295609470004384147bb63dd6e9cb296df9a7d5078da29e933f9a51f1b3978",
+  "size": 38323358,
+  "notes": "v1.6.0 更新（稳定版）\n\n新增：\n- 可选只读 MCP 服务，供任意 Agent 查询归巢数据：\n  - stdio：`python -m guichao.mcp_server --home <数据目录>`\n  - 本机 HTTP：设置 → 后台与启动 → Agent 接入（MCP），默认 `127.0.0.1:8765/mcp`\n  - 10 个只读工具：版本、统计、文件、文件详情、建议、操作、溯源、规则、文档全文、微信目录\n  - 不提供移动/删除/撤销；所有写操作必须由人在桌面端确认\n- 设置页可开启/关闭 MCP、修改端口、复制 Agent 配置\n- 同时包含 v1.5.0 的回执内嵌可点击链接（PDF/DOCX/PPTX/HTML/LNK）\n\n文档：\n- docs/功能清单.md\n- docs/MCP接入.md\n\n测试：150 项通过。\n\n注意：MCP 默认关闭；只监听 127.0.0.1；HTTP 默认无 token，本机进程可访问，可在 settings.json 设置 mcp.token。\n\n附件：\n- GuiChao_v1.6.0.exe\n- GuiChao_v1.6.0_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-01T08:22:01+00:00"
+  "published_at": "2026-12-03T02:06:47+00:00"
 }
