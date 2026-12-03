@@ -1,10 +1,10 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.8.0/GuiChao_v1.8.0.exe",
-  "sha256": "bb2141e6c02b4234604618b29141a0c24e8624df38cc0e51bea69a59664cad07",
-  "size": 38352059,
-  "notes": "v1.8.0 更新（MCP 全功能）\n\nMCP 从“查询 + 写文件”扩展为 38 个工具（15 查询 + 23 写/管理）：\n\n任务：\n- guichao_start_scan：重新扫描微信目录，可选外部项目目录，完成后分析\n- guichao_start_analysis：重新分析\n- guichao_start_doc_index：建立/更新文档全文索引\n- guichao_get_job / guichao_list_jobs / guichao_cancel_job：任务进度与取消\n\n配置与规则：\n- 项目目录添加/移除/列出\n- 微信目录添加/移除/重新检测\n- 归位规则新增/删除\n- 忽略建议/抑制重复提示\n- 受支持安全设置项修改（扫描/分析/后台/执行策略/UI/更新检查）\n\n文件与维护：\n- 预览、执行建议、移动、删除、撤销\n- 清理隔离区、清理失败残留、清除文档索引\n\n安全：\n- 文件操作、配置修改、清理等每次在归巢桌面端弹确认框；\n- 扫描/分析/索引为后台任务，可随时取消；\n- stdio 模式仅 15 个查询工具；\n- 查询仍为只读 SQLite；MCP 只监听 127.0.0.1；\n- 不暴露 LLM API Key / MCP token。\n\n兼容：\n- Streamable HTTP/SSE + Mcp-Session-Id，兼容 WorkBuddy；\n- 浏览器打开 /mcp 返回说明页，不再 405；\n- 设置页分开复制 HTTP/stdio 配置，避免 spawn python ENOENT。\n\n测试：164 项通过。\n\n附件：\n- GuiChao_v1.8.0.exe\n- GuiChao_v1.8.0_Green.zip\n",
+  "version": "1.8.1",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.8.1/GuiChao_v1.8.1.exe",
+  "sha256": "c9f4a083ad705c90443a6204e81c0f02b95a5234ee0a3543829b8f34d98444fb",
+  "size": 38353577,
+  "notes": "v1.8.1 更新\n\n修复：\n- Agent 确认弹窗改为按文本动态高度/宽度，按钮不再被裁；\n- 动作名改为中文：delete_saved → 移入隔离区 / 永久删除；不再显示原始动作名；\n- 批量清单改为文件一行、动作一行，避免奇怪换行和孤立圆点。\n\nMCP 引导：\n- initialize 增加强 instructions：涉及微信文件/清理/整理/扫描/分析/项目目录时优先调用 guichao_*，不要自行扫描微信目录；\n- 所有工具描述加【归巢】前缀；\n- 新增 MCP prompts/guichao_workflow；\n- 文档增加 WorkBuddy 连接器描述/项目规则建议。\n\n版本号：\n- 确定 MAJOR.MINOR.PATCH 规则；\n- MINOR 上限 99，PATCH 上限 999；\n- 修复/兼容/打包只加第三位，不再持续加第二位；\n- 本次为 1.8.1（第三位修复）。\n\n测试：167 项通过。\n\n附件：\n- GuiChao_v1.8.1.exe\n- GuiChao_v1.8.1_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T03:21:53+00:00"
+  "published_at": "2026-12-03T03:49:06+00:00"
 }
