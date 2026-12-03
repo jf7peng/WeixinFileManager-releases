@@ -1,10 +1,10 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.7.1/GuiChao_v1.7.1.exe",
-  "sha256": "1aa53d06ff18350561617a67e27aa79f84955ced7c51edd7a3e2a16e23b074a7",
-  "size": 38338370,
-  "notes": "v1.7.1 更新（MCP 连接修复）\n\n- 修复浏览器直接打开 `http://127.0.0.1:8765/mcp` 显示 405：现在返回可读说明页；\n- MCP HTTP 支持 Streamable HTTP：\n  - `Mcp-Session-Id` 会话头；\n  - POST 可用 `text/event-stream` 返回 SSE；\n  - GET 支持 SSE 保活，兼容 WorkBuddy 等客户端；\n  - 保留普通 JSON 响应。\n- 修复 WorkBuddy `spawn python ENOENT` 的配置引导：\n  - 设置页分开「复制 HTTP 配置」与「复制 stdio 配置」；\n  - WorkBuddy 推荐 HTTP 配置：`type: http` + `url: http://127.0.0.1:8765/mcp`；\n  - stdio 配置使用本机绝对 Python 路径；打包版无 Python 时会提示改用 HTTP。\n- 新增 `--mcp-stdio` 无界面入口（有 Python/控制台时可用）。\n- 全量 159 项测试通过；OCR 自检通过。\n\n注意：MCP 写操作仍需在归巢桌面端弹窗人工确认。\n\n附件：\n- GuiChao_v1.7.1.exe\n- GuiChao_v1.7.1_Green.zip\n",
+  "version": "1.8.0",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.8.0/GuiChao_v1.8.0.exe",
+  "sha256": "bb2141e6c02b4234604618b29141a0c24e8624df38cc0e51bea69a59664cad07",
+  "size": 38352059,
+  "notes": "v1.8.0 更新（MCP 全功能）\n\nMCP 从“查询 + 写文件”扩展为 38 个工具（15 查询 + 23 写/管理）：\n\n任务：\n- guichao_start_scan：重新扫描微信目录，可选外部项目目录，完成后分析\n- guichao_start_analysis：重新分析\n- guichao_start_doc_index：建立/更新文档全文索引\n- guichao_get_job / guichao_list_jobs / guichao_cancel_job：任务进度与取消\n\n配置与规则：\n- 项目目录添加/移除/列出\n- 微信目录添加/移除/重新检测\n- 归位规则新增/删除\n- 忽略建议/抑制重复提示\n- 受支持安全设置项修改（扫描/分析/后台/执行策略/UI/更新检查）\n\n文件与维护：\n- 预览、执行建议、移动、删除、撤销\n- 清理隔离区、清理失败残留、清除文档索引\n\n安全：\n- 文件操作、配置修改、清理等每次在归巢桌面端弹确认框；\n- 扫描/分析/索引为后台任务，可随时取消；\n- stdio 模式仅 15 个查询工具；\n- 查询仍为只读 SQLite；MCP 只监听 127.0.0.1；\n- 不暴露 LLM API Key / MCP token。\n\n兼容：\n- Streamable HTTP/SSE + Mcp-Session-Id，兼容 WorkBuddy；\n- 浏览器打开 /mcp 返回说明页，不再 405；\n- 设置页分开复制 HTTP/stdio 配置，避免 spawn python ENOENT。\n\n测试：164 项通过。\n\n附件：\n- GuiChao_v1.8.0.exe\n- GuiChao_v1.8.0_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T02:58:34+00:00"
+  "published_at": "2026-12-03T03:21:53+00:00"
 }
