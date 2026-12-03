@@ -1,10 +1,10 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.8.1/GuiChao_v1.8.1.exe",
-  "sha256": "c9f4a083ad705c90443a6204e81c0f02b95a5234ee0a3543829b8f34d98444fb",
-  "size": 38353577,
-  "notes": "v1.8.1 更新\n\n修复：\n- Agent 确认弹窗改为按文本动态高度/宽度，按钮不再被裁；\n- 动作名改为中文：delete_saved → 移入隔离区 / 永久删除；不再显示原始动作名；\n- 批量清单改为文件一行、动作一行，避免奇怪换行和孤立圆点。\n\nMCP 引导：\n- initialize 增加强 instructions：涉及微信文件/清理/整理/扫描/分析/项目目录时优先调用 guichao_*，不要自行扫描微信目录；\n- 所有工具描述加【归巢】前缀；\n- 新增 MCP prompts/guichao_workflow；\n- 文档增加 WorkBuddy 连接器描述/项目规则建议。\n\n版本号：\n- 确定 MAJOR.MINOR.PATCH 规则；\n- MINOR 上限 99，PATCH 上限 999；\n- 修复/兼容/打包只加第三位，不再持续加第二位；\n- 本次为 1.8.1（第三位修复）。\n\n测试：167 项通过。\n\n附件：\n- GuiChao_v1.8.1.exe\n- GuiChao_v1.8.1_Green.zip\n",
+  "version": "1.9.0",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.9.0/GuiChao_v1.9.0.exe",
+  "sha256": "5ac748990a43d534b8c8f4ce9bf59643daafaad4b433b1943619b9d9b3a68ca5",
+  "size": 38362175,
+  "notes": "v1.9.0 更新（非项目媒体清理）\n\n新增图片/视频/声音清理建议，全部满足才推荐：\n1. 类型为图片/视频/声音（gif/svg/ico 等表情图标排除）；\n2. 路径不在任何项目根目录，且文件名没有高置信项目匹配；\n3. 最后修改时间早于阈值（默认 365 天）；\n4. 体积达到下限：图片 50 KB、视频 5 MB、声音 100 KB；\n5. 不是重复文件组中的唯一保留份，不是已另存/旧版本/空文件/云端占位；\n6. 每轮最多 100 条，按年龄/体积/媒体命名特征排序。\n\n设置页新增“非项目媒体清理”：\n- 启用开关、图片/视频/声音分类开关；\n- 最少天数、各类体积下限、每轮上限；\n- 只生成建议，不自动删除；执行仍弹确认框，默认进隔离区可撤销。\n\n整理建议页新增“媒体”筛选；动作显示“清理非项目媒体”，MCP 同样可查询/执行。\n\n测试：173 项通过；OCR 自检通过。\n\n附件：\n- GuiChao_v1.9.0.exe\n- GuiChao_v1.9.0_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T03:49:06+00:00"
+  "published_at": "2026-12-03T16:41:15+00:00"
 }
