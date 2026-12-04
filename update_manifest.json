@@ -1,10 +1,10 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.9.0/GuiChao_v1.9.0.exe",
-  "sha256": "5ac748990a43d534b8c8f4ce9bf59643daafaad4b433b1943619b9d9b3a68ca5",
-  "size": 38362175,
-  "notes": "v1.9.0 更新（非项目媒体清理）\n\n新增图片/视频/声音清理建议，全部满足才推荐：\n1. 类型为图片/视频/声音（gif/svg/ico 等表情图标排除）；\n2. 路径不在任何项目根目录，且文件名没有高置信项目匹配；\n3. 最后修改时间早于阈值（默认 365 天）；\n4. 体积达到下限：图片 50 KB、视频 5 MB、声音 100 KB；\n5. 不是重复文件组中的唯一保留份，不是已另存/旧版本/空文件/云端占位；\n6. 每轮最多 100 条，按年龄/体积/媒体命名特征排序。\n\n设置页新增“非项目媒体清理”：\n- 启用开关、图片/视频/声音分类开关；\n- 最少天数、各类体积下限、每轮上限；\n- 只生成建议，不自动删除；执行仍弹确认框，默认进隔离区可撤销。\n\n整理建议页新增“媒体”筛选；动作显示“清理非项目媒体”，MCP 同样可查询/执行。\n\n测试：173 项通过；OCR 自检通过。\n\n附件：\n- GuiChao_v1.9.0.exe\n- GuiChao_v1.9.0_Green.zip\n",
+  "version": "1.9.1",
+  "url": "https://github.com/jf7peng/WeixinFileManager-releases/releases/download/v1.9.1/GuiChao_v1.9.1.exe",
+  "sha256": "61b8687d5af045f703f58d628edd896d2a7614efc9404530847a6f7cbfad17fe",
+  "size": 38361456,
+  "notes": "v1.9.1 更新（修复自动更新不重启）\n\n根因：\n- 更新脚本里 backup 写成 `try { ... } { }`，这是无效 PowerShell；\n- PowerShell 解析失败，脚本直接退出，所以归巢关闭后没有替换、也没有重启。\n\n修复：\n- 改为合法的 try/catch；\n- 等待旧进程退出后延迟 2 秒，给单实例锁/文件句柄释放时间；\n- 启动新 exe 最多重试 6 次，并检查是否提前退出；\n- 仍失败时用 cmd start / Invoke-Item 兜底；\n- 更新脚本写日志：`%TEMP%\\guichao_update_apply.log`；\n- 增加 PowerShell 语法测试，防止再次生成无效脚本。\n\n测试：174 项通过。\n\n附件：\n- GuiChao_v1.9.1.exe\n- GuiChao_v1.9.1_Green.zip\n",
   "min_version": "",
   "require_signature": false,
-  "published_at": "2026-12-03T16:41:15+00:00"
+  "published_at": "2026-12-04T06:39:26+00:00"
 }
